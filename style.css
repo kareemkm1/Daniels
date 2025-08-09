@@ -1,0 +1,648 @@
+*,
+::after,
+::before {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    scroll-behavior: smooth;
+}
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Montserrat", sans-serif;
+}
+
+
+p {
+    color: #748182;
+}
+
+
+
+
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show {
+
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 5px;
+    color: rgb(129, 148, 170) !important;
+
+
+}
+
+
+
+.home-bg {
+    background-image: url(imgs/bg.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 100vh;
+}
+
+.bg-layout {
+    background-color: rgba(0, 0, 0, 0.709);
+}
+
+.header-icon {
+    background-color: rgb(0, 0, 0);
+    width: 35px;
+    height: 35px;
+
+}
+
+
+.typing {
+    font-size: 60px;
+    font-weight: 300;
+}
+
+.typing::after {
+    content: "";
+    animation: typing 15s infinite;
+    animation-timing-function: cubic-bezier(0.4, 0.0, 0.2, 1);
+    font-size: 60px;
+    font-weight: 400;
+}
+
+@keyframes typing {
+    0% {
+        content: "D|";
+    }
+
+    1% {
+        content: "De|";
+    }
+
+    2% {
+        content: "Dev|";
+    }
+
+    3% {
+        content: "Deve|";
+    }
+
+    4% {
+        content: "Devel|";
+    }
+
+    5% {
+        content: "Develo|";
+    }
+
+    6% {
+        content: "Develop|";
+    }
+
+    7% {
+        content: "Develope|";
+    }
+
+    8% {
+        content: "Developer|";
+    }
+
+    15% {
+        content: "Developer|";
+    }
+
+    16% {
+        content: "Develope|";
+    }
+
+    17% {
+        content: "Develop|";
+    }
+
+    18% {
+        content: "Develo|";
+    }
+
+    19% {
+        content: "Devel|";
+    }
+
+    20% {
+        content: "Deve|";
+    }
+
+    21% {
+        content: "Dev|";
+    }
+
+    22% {
+        content: "De|";
+    }
+
+    23% {
+        content: "D|";
+    }
+
+    25% {
+        content: "De|";
+    }
+
+    26% {
+        content: "Des|";
+    }
+
+    27% {
+        content: "Desi|";
+    }
+
+    28% {
+        content: "Desig|";
+    }
+
+    29% {
+        content: "Design|";
+    }
+
+    30% {
+        content: "Designe|";
+    }
+
+    31% {
+        content: "Designer|";
+    }
+
+    38% {
+        content: "Designer|";
+    }
+
+    39% {
+        content: "Designe|";
+    }
+
+    40% {
+        content: "Design|";
+    }
+
+    41% {
+        content: "Desig|";
+    }
+
+    42% {
+        content: "Desi|";
+    }
+
+    43% {
+        content: "Des|";
+    }
+
+    44% {
+        content: "De|";
+    }
+
+    45% {
+        content: "D|";
+    }
+
+    50% {
+        content: "L|";
+    }
+
+    51% {
+        content: "La|";
+    }
+
+    52% {
+        content: "Lar|";
+    }
+
+    53% {
+        content: "Larr|";
+    }
+
+    54% {
+        content: "Larry|";
+    }
+
+    55% {
+        content: "Larry D|";
+    }
+
+    56% {
+        content: "Larry Da|";
+    }
+
+    57% {
+        content: "Larry Dan|";
+    }
+
+    58% {
+        content: "Larry Dani|";
+    }
+
+    59% {
+        content: "Larry Danie|";
+    }
+
+    60% {
+        content: "Larry Daniel|";
+    }
+
+    61% {
+        content: "Larry Daniels|";
+    }
+
+    70% {
+        content: "Larry Daniels|";
+    }
+
+    71% {
+        content: "Larry Daniel|";
+    }
+
+    72% {
+        content: "Larry Danie|";
+    }
+
+    73% {
+        content: "Larry Dani|";
+    }
+
+    74% {
+        content: "Larry Dan|";
+    }
+
+    75% {
+        content: "Larry Da|";
+    }
+
+    76% {
+        content: "Larry D|";
+    }
+
+    77% {
+        content: "Larry|";
+    }
+
+    78% {
+        content: "Larr|";
+    }
+
+    79% {
+        content: "Lar|";
+    }
+
+    80% {
+        content: "La|";
+    }
+
+    81% {
+        content: "L|";
+    }
+
+    82% {
+        content: "|";
+    }
+
+    100% {
+        content: "|";
+    }
+}
+
+
+
+/* About-section */
+.hamada {
+    position: relative;
+}
+
+.hamada::after {
+    content: "";
+    width: 80%;
+    height: 80%;
+    background-image: url(imgs/dots.png);
+    background-position: center center;
+    background-repeat: repeat;
+    position: absolute;
+    right: 27%;
+    top: 27%;
+    z-index: -1;
+}
+
+.contact-me-btn {
+    transition: all 0.5s ease-in-out;
+}
+
+.about-btn {
+    transition: all 0.5s ease-in-out;
+}
+
+.about-btn:hover {
+    background-color: white !important;
+    color: black !important;
+}
+
+.bg-gray {
+    background-color: #F7F7F7;
+}
+
+.section-header h2 {
+    font-size: 40px;
+    line-height: 44px;
+    font-weight: 900;
+    position: relative;
+    z-index: 4;
+    text-align: center;
+}
+
+.section-header h2::after {
+    content: "";
+    width: 100%;
+    height: 30px;
+    background-image: url(imgs/dots.png);
+    background-repeat: repeat;
+    position: absolute;
+    bottom: -10px;
+    left: 0%;
+    z-index: -1;
+}
+
+/* services-section */
+
+.services-icon {
+    width: 80px;
+    height: 80px;
+    transition: all 0.5s ease-in-out;
+}
+
+
+
+.services-section-card:hover .services-icon {
+    background-color: black;
+    color: white;
+}
+
+
+/* portoflio section */
+.nav-pills .show>.nav-link {
+    transition: all 1s ease-in-out;
+}
+
+.nav-pills .nav-link.active {
+    transition: all 1s ease-in-out;
+}
+
+.nav-pills .nav-link.active,
+.nav-pills .show>.nav-link {
+    color: black;
+    background-color: transparent;
+
+    text-decoration-line: underline;
+    text-decoration-thickness: 3px;
+}
+
+.port-img-layout {
+    width: 90%;
+    height: 95%;
+    margin: auto;
+    background-color: white;
+    position: absolute;
+    top: 0%;
+    bottom: 0%;
+    left: 0%;
+    right: 0%;
+    opacity: 0;
+    transition: all 0.5s ease-in-out;
+
+}
+
+.port-img-layout:hover {
+    opacity: 0.9;
+}
+
+
+
+.port-section-icon {
+    width: 30px;
+    height: 30px;
+    border: 0px solid transparent;
+    border-radius: 100px;
+    border: 1px solid black;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    transition: all 0.3s ease-in-out;
+}
+
+.port-section-icon:hover {
+    background-color: white;
+    color: black;
+}
+
+
+
+/* Testimonial Section */
+
+.testimonial-img {
+    width: 100px;
+    height: 100px;
+}
+
+
+.btn-ideicator:hover {
+    opacity: 1;
+}
+
+.carousel-indicators [data-bs-target] {
+
+    background-color: #7a7777;
+
+}
+
+
+
+/* rating-section */
+
+
+@property --w-850 {
+    syntax: "<integer>";
+    initial-value: 850;
+    inherits: false;
+}
+
+.w-850 {
+    animation: w-850 5s infinite ease-in-out;
+    animation-duration: 10s;
+    counter-reset: num var(--w-850);
+    font: 800 40px system-ui;
+    /* padding: 2rem; */
+}
+
+.w-850::after {
+    content: counter(num);
+}
+
+@keyframes w-850 {
+    from {
+        --w-850: 0;
+    }
+
+    to {
+        --w-850: 850;
+    }
+}
+
+
+
+
+
+@property --w-230 {
+    syntax: "<integer>";
+    initial-value: 230;
+    inherits: false;
+}
+
+.w-230 {
+    animation: w-230 5s infinite ease-in-out;
+    animation-duration: 10s;
+    counter-reset: num var(--w-230);
+    font: 800 40px system-ui;
+    /* padding: 2rem; */
+}
+
+.w-230::after {
+    content: counter(num);
+}
+
+@keyframes w-230 {
+    from {
+        --w-230: 0;
+    }
+
+    to {
+        --w-230: 230;
+    }
+}
+
+
+
+
+
+@property --w-9450 {
+    syntax: "<integer>";
+    initial-value: 9450;
+    inherits: false;
+}
+
+.w-9450 {
+    animation: w-9450 5s infinite ease-in-out;
+    animation-duration: 10s;
+    counter-reset: num var(--w-9450);
+    font: 800 40px system-ui;
+    /* padding: 2rem; */
+}
+
+.w-9450::after {
+    content: counter(num);
+}
+
+@keyframes w-9450 {
+    from {
+        --w-9450: 0;
+    }
+
+    to {
+        --w-9450: 9450;
+    }
+}
+
+
+
+@property --w-780 {
+    syntax: "<integer>";
+    initial-value: 780;
+    inherits: false;
+}
+
+.w-780 {
+    animation: w-780 5s infinite ease-in-out;
+    animation-duration: 10s;
+    counter-reset: num var(--w-780);
+    font: 800 40px system-ui;
+    /* padding: 2rem; */
+}
+
+.w-780::after {
+    content: counter(num);
+}
+
+@keyframes w-780 {
+    from {
+        --w-780: 0;
+    }
+
+    to {
+        --w-780: 780;
+    }
+}
+
+
+
+
+/* Team-section */
+
+
+.team-body-card {
+    background-color: #5B5B5B;
+}
+
+
+
+.team-img {
+
+    transition: all 0.5s ease-in-out;
+}
+
+.team-img-layout {
+    width: 50%;
+    height: 50%;
+    margin: auto;
+    background-color: white;
+    top: 0%;
+    bottom: 0%;
+    left: 0%;
+    right: 0%;
+    opacity: 0;
+    transition: all 0.5s ease-in-out;
+}
+
+.img-layout-container:hover .team-img-layout {
+    opacity: 0.95;
+    width: 98%;
+    height: 98%;
+    transform: rotateY(180deg);
+}
+
+.img-layout-container:hover .team-img {
+    transform: scale(1.2);
+}
+
+.team-card:hover .team-img-layout {
+    opacity: 0.95;
+    width: 98%;
+    height: 98%;
+    transform: rotateY(180deg);
+}
+
+
+
+.form-control:focus {
+    color: #5B5B5B;
+    background-color: #F4F4F4;
+    border-color: #F4F4F4;
+    outline: 0;
+    box-shadow: 0 0 0 0 #F4F4F4;
+}
